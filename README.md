@@ -195,4 +195,14 @@ git clone https://github.com/Ferenc-Takacs/IView.git
 cd IView
 cargo run --release
 ```
+Updating iview does not update dependent projects. We can use the
+```bash
+cargo update -p my-jp2-sy
+```
+ command for this.
+
+If not compile the remote (my-jp2-sys = { git = "https://github.com/Ferenc-Takacs/my-jp2-sys" }) modul,
+then use that as local modul (my-jp2-sys =  { path = "../my-jp2-sys" }), with modify in Cargo.toml file.
+
+
 ![IView preview](screenshots/preview.jpg)
